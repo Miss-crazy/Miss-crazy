@@ -6,7 +6,7 @@ I'm genuinely fascinated by what's happening at the frontier of AI  how LLMs rea
 
 Outside of tech, I draw and read a lot. They are just ways to exist outside a screen for a bit. I like trying things I've never done before, picking up random skills, and occasionally going down a rabbit hole I did not plan for. That's just how I'm wired.
 
-Let's connect — I'm always up for interesting conversations, collaborations, or just geeking out over AI.
+Let's connect! I'm always up for interesting conversations, collaborations, or just geeking out over AI.
 
 ---
 
